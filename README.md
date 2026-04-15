@@ -121,3 +121,9 @@ dev-only.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/http-cookies-in-the-wild-are-a-mess-i-built-a-cli-that-eats-them-30cc
+<!-- /sen-publish:links -->
