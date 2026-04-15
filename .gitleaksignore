@@ -1,0 +1,4 @@
+# Canonical jwt.io example token and synthetic bogus-sig strings — not real secrets.
+/Users/me/Code/sen/portfolio/repos/cookie-decode/tests/detectors.test.ts:jwt:12
+/Users/me/Code/sen/portfolio/repos/cookie-decode/tests/main.test.ts:jwt:126
+/Users/me/Code/sen/portfolio/repos/cookie-decode/README.md:generic-api-key:12

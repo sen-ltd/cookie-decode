@@ -1,0 +1,26 @@
+{
+  "name": "cookie-decode",
+  "version": "0.1.0",
+  "description": "A zero-dependency TypeScript CLI that parses a raw Cookie: header and pretty-prints every cookie with auto-detected JWT, base64, URL-encoded, and session-id shapes.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "cookie-decode": "dist/main.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx src/main.ts",
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
